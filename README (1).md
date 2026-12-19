@@ -1,11 +1,9 @@
-# Router configurations
+# Router configurations (optional)
 
-Export each router from its terminal and save the output here, one file per router:
+If the GNS3 project still exists, export each router and save the output here:
 
 ```
 /export file=r-pusat
 ```
 
-Planned files: `r-1.rsc`, `r-2.rsc`, `r-3.rsc`, `r-cabang1.rsc`, `r-cabang2.rsc`, `r-pusat.rsc`.
-
-Before committing, remove or replace passwords, VPN secrets, and Cloudflare tokens.
+Before committing, remove passwords, VPN secrets, and Cloudflare tokens.
