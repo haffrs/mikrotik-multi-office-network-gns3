@@ -43,13 +43,13 @@ The scheme follows the assignment. `X` and `Y` are student-specific digits.
 
 | Link | Subnet |
 |---|---|
-| R-3 to PC-Public | 4.4.XY.0/24 |
-| R-3 to R-Pusat | 3.3.XY.0/24 |
+| R-3 to PC-Public | 4.4.71.0/24 |
+| R-3 to R-Pusat | 3.3.71.0/24 |
 | R-3 to R-1 | 13.13.13.0/24 |
 | R-3 to R-2 | 23.23.23.0/24 |
 | R-1 to R-2 | 12.12.12.0/24 |
-| R-1 to R-Cabang1 | 1.1.X.0/24 |
-| R-2 to R-Cabang2 | 2.2.Y.0/24 |
+| R-1 to R-Cabang1 | 1.1.7.0/24 |
+| R-2 to R-Cabang2 | 2.2.1.0/24 |
 
 The interface addresses of R-3 are shown in [images/03-r3-address-list.jpg](images/03-r3-address-list.jpg).
 
@@ -81,5 +81,4 @@ Computer networking, OSPF dynamic routing, NAT and port forwarding, DNS, site-to
 ├── README.md
 ├── images/      screenshots
 ├── docs/        test plan
-└── configs/     exported router configurations (optional)
 ```
